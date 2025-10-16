@@ -1,0 +1,18 @@
+<!-- <p>parent works!</p> -->
+<div style="background-color: antiquewhite; padding: 10px">
+  <h1>Hi from Parent</h1>
+  <input [(ngModel)]="name" type="text" placeholder="type you name " />
+  <h2>message from child: {{ message }}</h2>
+</div>
+
+<section style="background-color: aliceblue; padding: 10px">
+  <input
+    [(ngModel)]="data"
+    type="text"
+    placeholder="type data to sharedServies"
+    ((change))="sendData()"
+  />
+</section>
+<br />
+
+<app-child [name]="name" (notify)="handle($event)"></app-child>

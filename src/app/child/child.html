@@ -1,0 +1,14 @@
+<!-- <p>child works!</p> -->
+<div style="background-color: antiquewhite; padding: 10px">
+  <h1>Here is the child</h1>
+  <p>Your name is: {{ name }}</p>
+  <input
+    (change)="sendNotification()"
+    type="text"
+    placeholder="type a message then enter ...."
+    [(ngModel)]="message"
+  />
+</div>
+<h3 style="background-color: aliceblue; padding: 10px">Data shared:{{ data }}</h3>
+
+<!-- <button (click)="sendNotification()">Notify Parent</button> -->
